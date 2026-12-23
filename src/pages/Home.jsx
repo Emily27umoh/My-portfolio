@@ -38,11 +38,10 @@ export default function Home() {
                 </span>
 
                 <h1
-                className="mt-5 animate-fade-up text-4xl font-extrabold leading-tight text-slate-900 sm:text-5xl lg:text-6xl"
+                className="mt-5 animate-fade-up text-4xl font-extrabold leading-tight text-slate-900 sm:text-5xl lg:text-5xl"
                 style={{ animationDelay: '150ms' }}
                 >
                 Hi, I'm Emily Umoh{' '}
-                <span className="inline-block origin-[70%_70%] animate-wave">👋</span>
                 </h1>
 
                 <h2
@@ -58,7 +57,7 @@ export default function Home() {
                 style={{ animationDelay: '450ms' }}
                 >
                 A passionate Frontend Developer with strong skills in HTML, CSS,
-                JavaScript and modern frameworks. I turn ideas into beautiful web
+                JavaScript and modern frameworks, Tailwindcss and React. I turn ideas into beautiful web
                 experiences.
                 </p>
 

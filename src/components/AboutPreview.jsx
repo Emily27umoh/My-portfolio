@@ -7,7 +7,7 @@ const LAPTOP_IMAGE = '/images/laptop.png'
 // Edit your details here
 const details = [
   {
-    text: 'B.Sc (In View) – NOUN',
+    text: 'B.Sc Computer Science (In View) – NOUN',
     icon: (
       <>
         <path d="M22 10 12 5 2 10l10 5 10-5Z" />
@@ -29,7 +29,7 @@ const details = [
     ),
   },
   {
-    text: 'emilyumoh@gmail.com',
+    text: 'emmyekama@gmail.com',
     icon: (
       <>
         <rect x="2" y="4" width="20" height="16" rx="2" />
@@ -43,13 +43,12 @@ export default function AboutPreview() {
   return (
     <section className="mx-auto max-w-6xl px-5 py-10">
       <Reveal>
-        <div className="grid items-center gap-6 overflow-hidden rounded-3xl border border-brand-light bg-gradient-to-r from-white to-brand-light/60 p-6 shadow-sm md:grid-cols-[1fr_1.2fr_1fr] md:gap-0 md:p-0">
+        <div className="grid items-center gap-6 overflow-hidden rounded-3xl border border-brand-light bg-linear-to-r from-white to-brand-light/60 p-6 shadow-sm md:grid-cols-[1fr_1.2fr_1fr] md:gap-0 md:p-0">
           {/* ----- Laptop ----- */}
-          <div className="relative flex h-56 items-center justify-center md:h-full md:min-h-[200px]">
-            <div className="absolute bottom-4 left-4 top-4 w-3/4 rounded-[55%_45%_50%_50%/50%_55%_45%_50%] bg-gradient-to-br from-blue-500 to-brand md:left-6" />
-            <img
-              src={LAPTOP_IMAGE}
-              alt="Laptop showing code"
+          <div className="relative flex h-56 items-center justify-center md:h-full md:min-h-50">
+            <div className="absolute bottom-4 left-4 top-4 w-3/4 rounded-[55%_45%_50%_50%/50%_55%_45%_50%] bg-linear-to-br from-blue-500 to-brand md:left-6" />
+            <img src={LAPTOP_IMAGE}
+             alt="Laptop showing code"
               className="relative z-10 h-full max-h-52 w-auto object-contain transition-transform duration-500 hover:scale-105"
             />
           </div>
