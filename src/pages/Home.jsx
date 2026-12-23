@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import Reveal from '../components/Reveal'
 import AboutPreview from '../components/AboutPreview'
 import Skills from '../components/Skills'
+import FeaturedProjects from '..components/FeaturedProjects'
 
 // Change these two lines to update your photo and GitHub link
 const PROFILE_IMAGE = '/images/Emily.png'
@@ -137,6 +138,7 @@ export default function Home() {
       
       <AboutPreview />
       <Skills />
+      <FeaturedProjects />
     </>
   )
 }
